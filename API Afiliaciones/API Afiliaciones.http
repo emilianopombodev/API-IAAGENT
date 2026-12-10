@@ -1,0 +1,44 @@
+@API_Afiliaciones_HostAddress = http://localhost:5036
+
+### Todos / con filtros
+GET {{API_Afiliaciones_HostAddress}}/api/Afiliado?apellido=Ruiz
+Accept: application/json
+
+### Grupo familiar de un contrato
+GET {{API_Afiliaciones_HostAddress}}/api/Afiliado/10001
+Accept: application/json
+
+### Un integrante
+GET {{API_Afiliaciones_HostAddress}}/api/Afiliado/10001/1
+Accept: application/json
+
+### Por documento
+GET {{API_Afiliaciones_HostAddress}}/api/Afiliado/documento/30111222
+Accept: application/json
+
+### Agente de IA (Ollama local)
+POST {{API_Afiliaciones_HostAddress}}/api/Agente
+Content-Type: application/json
+
+{
+  "pregunta": "¿Quiénes integran el contrato 10001 y qué edad tienen?"
+}
+
+### Agente: pedir baja de contrato (no ejecuta, devuelve contratoPendienteDeBaja)
+POST {{API_Afiliaciones_HostAddress}}/api/Agente
+Content-Type: application/json
+
+{
+  "pregunta": "Dar de baja el contrato 10002"
+}
+
+### Agente: confirmar baja de contrato (ejecuta)
+POST {{API_Afiliaciones_HostAddress}}/api/Agente
+Content-Type: application/json
+
+{
+  "pregunta": "Confirmo, dar de baja el contrato 10002",
+  "confirmarBajaContrato": 10002
+}
+
+###
