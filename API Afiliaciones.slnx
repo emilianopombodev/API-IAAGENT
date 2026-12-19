@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="API Afiliaciones/API Afiliaciones.csproj" />
+  <Project Path="API Afiliaciones.Evals/API Afiliaciones.Evals.csproj" />
 </Solution>

@@ -485,3 +485,6 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
+
+# Resultados de corridas de evals
+API Afiliaciones.Evals/resultados/
